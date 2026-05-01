@@ -1,0 +1,83 @@
+======================================================================
+DATA QUALITY REPORT - AIRBNB ETL PIPELINE
+======================================================================
+
+Generated: 2026-04-05 21:56:52
+Total Records: 18237
+Total Columns: 12
+
+OVERALL QUALITY ASSESSMENT
+----------------------------------------------------------------------
+Overall Quality Score: 83.33/100
+Completeness:         100.0/100
+Accuracy:             33.33/100
+Consistency:          100.0/100
+Validity:             99.99/100
+Uniqueness:           100.0/100
+
+COMPLETENESS ASSESSMENT
+----------------------------------------------------------------------
+city:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+id:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+minimum_nights:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+name:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+price:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+room_type:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+source_file:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+price_imputed:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+price_category:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+minimum_nights_category:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+is_price_anomaly:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+run_id:
+  Non-null: 18237 | Null: 0 | Completeness: 100.0%
+
+ACCURACY ASSESSMENT
+----------------------------------------------------------------------
+id:
+  Min: 1.0 | Max: 1.574760542225568e+18 | Mean: 6.425919980810171e+17
+  Std Dev: 6.115474855426214e+17 | Outliers: 0
+minimum_nights:
+  Min: 1.0 | Max: 1124.0 | Mean: 16.54729396282283
+  Std Dev: 31.547973735173375 | Outliers: 95
+price:
+  Min: 35.0 | Max: 450.0 | Mean: 107.63667269836047
+  Std Dev: 6.013817046184385 | Outliers: 47
+
+CONSISTENCY ASSESSMENT
+----------------------------------------------------------------------
+PARIS: 30 records (0.16%)
+AMSTERDAM: 30 records (0.16%)
+BARCELONA: 18177 records (99.67%)
+
+VALIDITY ASSESSMENT
+----------------------------------------------------------------------
+Price Anomalies: 1
+
+price_category:
+  Unique Values: 4
+  Distribution: {'Standard': 18195, 'Budget': 27, 'Premium': 13, 'Luxury': 2}
+
+minimum_nights_category:
+  Unique Values: 4
+  Distribution: {'LongTerm': 7127, 'ShortTerm': 5767, 'Flexible': 4763, 'Standard': 580}
+
+UNIQUENESS ASSESSMENT
+----------------------------------------------------------------------
+Total Records: 18237
+Duplicate Records: 0
+Unique Records: 100.0%
+
+======================================================================
+END OF REPORT
+======================================================================

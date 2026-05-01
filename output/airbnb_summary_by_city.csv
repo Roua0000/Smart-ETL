@@ -1,0 +1,4 @@
+city,total_listings,avg_price,median_price,min_price,max_price,imputed_count,price_source_distribution,imputation_warning
+Amsterdam,30,154.17,117.5,48.0,420.0,0,observed=100.0%; mice_imputed=0.0%; cross_city_median=0.0%; unavailable=0.0%,
+Barcelona,18177,107.5,107.5,107.5,107.5,18177,observed=0.0%; mice_imputed=0.0%; cross_city_median=100.0%; unavailable=0.0%,ATTENTION: price entierement impute depuis mediane cross-city. Resultat indicatif.
+Paris,30,143.92,103.5,35.0,450.0,0,observed=100.0%; mice_imputed=0.0%; cross_city_median=0.0%; unavailable=0.0%,

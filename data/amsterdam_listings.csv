@@ -1,0 +1,31 @@
+id,name,price,minimum_nights,bedrooms,bathrooms,room_type,reviews_count,rating
+101,Cozy Canal House,"€85.00",1,1,1,Entire home/apt,35,4.7
+102,Modern Studio in De Pijp,"€110.00",2,0,1,Entire home/apt,42,4.8
+103,Spacious 2BR Near Jordaan,"€145.00",3,2,2,Entire home/apt,58,4.85
+104,Charming Room in Centrum,"€65.00",1,0,0.5,Private room,18,4.4
+105,Bright Apartment on Prinsengracht,"€135.00",2,1,1,Entire home/apt,71,4.8
+106,Dutch Townhouse with Garden,"€175.00",4,2,1.5,Entire home/apt,89,4.9
+107,Luxury Canalside Apartment,"€320.00",6,3,2,Entire home/apt,156,4.95
+108,Budget Room Near Central Station,"€48.00",1,0,0,Shared room,12,4.2
+109,Modern Loft in Amsterdam East,"€125.00",2,1,1,Entire home/apt,53,4.7
+110,Spacious Family Home,"€210.00",5,3,2,Entire home/apt,97,4.85
+111,Quiet Room in Oud-West,"€72.00",1,0,1,Private room,21,4.5
+112,Stylish 1BR in De Wallen,"€98.00",2,1,1,Entire home/apt,44,4.65
+113,Intimate Studio with View,"€88.00",1,0,1,Entire home/apt,28,4.6
+114,Modern 3BR Near the Vondelpark,"€200.00",4,3,2,Entire home/apt,84,4.85
+115,Charming 2BR in Grachtengordel,"€165.00",3,2,1.5,Entire home/apt,72,4.8
+116,Cozy Room in Amsterdam North,"€62.00",1,0,0.5,Private room,11,4.3
+117,Luxury Suite in Canal Ring,"€290.00",5,2,2.5,Entire home/apt,128,4.92
+118,Affordable Studio in Oost,"€78.00",1,0,1,Entire home/apt,23,4.5
+119,Bright Apartment in Oud-South,"€142.00",3,1,1,Entire home/apt,66,4.75
+120,Executive Penthouse in City Center,"€420.00",10,4,3,Entire home/apt,185,4.95
+121,Cozy Nook Near Leidseplein,"€95.00",2,1,1,Entire home/apt,37,4.7
+122,Modern Room in De Pijp,"€70.00",1,0,0.5,Private room,14,4.4
+123,Spacious House in Amsterdam South,"€240.00",6,4,2,Entire home/apt,103,4.85
+124,Budget Flat Near Zuidoost,"€65.00",1,0,1,Entire home/apt,15,4.3
+125,Elegant Canal View Room,"€105.00",2,0,1,Private room,42,4.7
+126,Modern Loft with Terrace,"€220.00",4,2,2,Entire home/apt,78,4.8
+127,Charming Studio in Jordaan,"€92.00",1,0,1,Entire home/apt,31,4.65
+128,Large Home for Groups,"€280.00",8,4,3,Entire home/apt,114,4.9
+129,Quiet Room in Plantage,"€75.00",1,0,1,Private room,17,4.5
+130,Premium Apartment Near Museums,"€350.00",5,3,2,Entire home/apt,141,4.88

@@ -1,0 +1,83 @@
+{
+  "source_glob": "data/*_listings.csv",
+  "sources": [
+    {
+      "city": "Paris",
+      "path": "data/paris_listings.csv",
+      "column_mapping": {}
+    },
+    {
+      "city": "Amsterdam",
+      "path": "data/amsterdam_listings.csv",
+      "column_mapping": {}
+    },
+    {
+      "city": "Barcelona",
+      "path": "data/barcelona_listings.csv",
+      "column_mapping": {}
+    }
+  ],
+  "extract": {
+    "required_columns": [
+      "id",
+      "name",
+      "price",
+      "minimum_nights"
+    ],
+    "strict_schema": true
+  },
+  "transform": {
+    "missing_strategy": "drop",
+    "critical_columns": [
+      "city",
+      "price"
+    ],
+    "duplicate_key_columns": [
+      "city",
+      "id"
+    ],
+    "price_positive_only": true,
+    "price_anomaly_threshold": 3.0,
+    "price_bins": [
+      0,
+      100,
+      200,
+      400,
+      999999999.0
+    ],
+    "price_labels": [
+      "Budget",
+      "Standard",
+      "Premium",
+      "Luxury"
+    ],
+    "price_imputation": {
+      "enabled": true,
+      "city_defaults": {
+        "barcelona": "global_median"
+      },
+      "fallback_to_global": false,
+      "default_value": 120.0
+    }
+  },
+  "quality": {
+    "report_filename": "quality_report.txt"
+  },
+  "quality_gate": {
+    "enabled": true,
+    "min_overall_score": 78.0,
+    "min_completeness_score": 95.0,
+    "min_accuracy_score": 30.0,
+    "max_price_anomaly_pct": 5.0
+  },
+  "loading": {
+    "staging_filename": "airbnb_staging.csv",
+    "curated_filename": "airbnb_cleaned.csv",
+    "summary_filename": "airbnb_summary_by_city.csv",
+    "rejected_filename": "rejected_rows.csv",
+    "key_columns": [
+      "city",
+      "id"
+    ]
+  }
+}

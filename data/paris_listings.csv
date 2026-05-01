@@ -1,0 +1,31 @@
+id,name,price,minimum_nights,bedrooms,bathrooms,room_type,reviews_count,rating
+1,Cozy Apartment in Marais,"$95.00",1,1,1,Entire home/apt,42,4.8
+2,Beautiful Studio Near Eiffel Tower,"$120.50",2,0,1,Entire home/apt,38,4.7
+3,Spacious 2BR in Le Marais,"$145.00",3,2,2,Entire home/apt,65,4.9
+4,Charming Parisian Flat,"$85.00",1,1,1,Entire home/apt,28,4.6
+5,Modern Apartment in 11th Arrondissement,"$110.00",2,1,1,Entire home/apt,52,4.8
+6,Bright Room in Latin Quarter,"$70.00",1,0,0.5,Private room,15,4.5
+7,Luxury Penthouse with Eiffel Tower View,"$350.00",7,3,2,Entire home/apt,142,4.95
+8,Budget Hostel Bed Near Bastille,"$35.00",1,0,0,Shared room,8,4.2
+9,Renovated 1BR in Montmartre,"$105.00",2,1,1,Entire home/apt,47,4.7
+10,Elegant 3BR Near Louvre,"$220.00",4,3,2,Entire home/apt,89,4.85
+11,Cozy Studio in Belleville,"$75.00",1,0,1,Entire home/apt,22,4.4
+12,Spacious Family Apartment,"$180.00",5,2,2,Entire home/apt,71,4.8
+13,Room in Parisian Townhouse,"$65.00",1,0,0.5,Private room,12,4.3
+14,Modern Loft in Pigalle,"$130.00",2,1,1,Entire home/apt,58,4.7
+15,Charming 2BR in Île Saint-Louis,"$165.00",3,2,1.5,Entire home/apt,76,4.85
+16,Studio with Garden Access,"$88.00",1,0,1,Entire home/apt,31,4.6
+17,Luxury Suite in 7th Arrondissement,"$280.00",5,2,2,Entire home/apt,115,4.9
+18,Affordable Room in Oberkampf,"$58.00",1,0,0.5,Private room,9,4.1
+19,Bright 1BR in Canal Saint-Martin,"$98.00",2,1,1,Entire home/apt,44,4.7
+20,Spacious Loft with Balcony,"$175.00",3,2,2,Entire home/apt,68,4.8
+21,Intimate Studio in Marais,"$82.00",1,0,1,Entire home/apt,25,4.5
+22,Modern 2BR Near Sacré-Cœur,"$155.00",3,2,1,Entire home/apt,63,4.75
+23,Chic Room in Montparnasse,"$72.00",1,0,0.5,Private room,14,4.4
+24,Executive Apartment in Champs-Élysées,"$450.00",10,3,3,Entire home/apt,198,4.95
+25,Cozy Nook in 5th Arrondissement,"$79.00",1,0,1,Entire home/apt,20,4.5
+26,Comfortable 1BR in République,"$102.00",2,1,1,Entire home/apt,49,4.7
+27,Large Townhouse for Groups,"$250.00",7,4,3,Entire home/apt,102,4.85
+28,Budget Studio Near Denfert,"$68.00",1,0,1,Entire home/apt,16,4.3
+29,Elegant Room in Passy,"$90.00",2,0,1,Private room,33,4.6
+30,Modern Penthouse in Bastille,"$320.00",6,3,2.5,Entire home/apt,125,4.9
