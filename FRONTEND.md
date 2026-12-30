@@ -1,27 +1,26 @@
-# Interface web
+# Web interface
 
-Le projet inclut maintenant un tableau de bord web autonome dans `app.py`.
-Il utilise uniquement la bibliotheque standard Python cote serveur et lit les
-artefacts ETL existants dans `output/`.
+The project includes a standalone web dashboard in `app.py`.
+On the server side it only uses the Python standard library, and it reads the existing ETL outputs in `output/`.
 
-## Lancer l'interface
+## Run the interface
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
 
-Ouvrez ensuite l'URL affichee dans le terminal, par exemple:
+Then open the URL shown in the terminal, for example:
 
 ```text
 http://127.0.0.1:8501
 ```
 
-L'interface lit par defaut:
+By default, the interface reads:
 
 - `airbnb_etl.db`
 - `airbnb_summary_by_city.csv`
 - `etl_report.md`
 
-Depuis la barre laterale, le bouton `Relancer ETL` execute le pipeline complet
-et rafraichit les indicateurs. Le lancement peut prendre du temps si le modele
-ML doit etre charge.
+From the sidebar, the `Relancer ETL` (Re-run ETL) button runs the full pipeline
+and refreshes the indicators. It may take some time if the ML model
+needs to be loaded.
